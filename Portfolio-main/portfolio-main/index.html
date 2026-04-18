@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Full Stack Developer & BCA Student - Portfolio showcasing projects, skills, and experience">
+    <meta name="keywords" content="portfolio, developer, full stack, BCA, Python, PHP, JavaScript">
+    <meta name="author" content="Vivek">
+    <title>VIVEKK | Full Stack Developer & BCA Student</title>
+    <script>
+        // Prevent FOUC by applying theme class before CSS loads.
+        // If user has no saved preference, default to dark to match JS behavior.
+        (function() {
+            try {
+                var theme = localStorage.getItem('theme');
+                if (theme === 'light') {
+                    // ensure light: remove any dark-mode class
+                    document.documentElement.classList.remove('dark-mode');
+                } else {
+                    // default to dark when no preference or explicitly 'dark'
+                    document.documentElement.classList.add('dark-mode');
+                }
+            } catch (e) {
+                // ignore (e.g., blocked localStorage)
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="#home" class="logo-text">VIVEKK</a>
+                </div>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+					 <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+					
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li>
+                        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" aria-pressed="false">
+                            <span class="theme-icon">🌙</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title reveal-item" data-delay="0.05">Hi, I'm VIVEK</h1>
+                <p class="hero-subtitle reveal-item" data-delay="0.15">Software developer focused on building reliable, accessible web applications.</p>
+                <p class="hero-tagline reveal-item" aria-live="polite" data-delay="0.3">
+                    <span id="typed" class="typed-text"></span><span class="typed-cursor" aria-hidden="true">|</span>
+                </p>
+                <p class="hero-description reveal-item" data-delay="0.45">Passionate about building modern web applications and solving complex problems with code</p>
+                <div class="hero-buttons reveal-item" data-delay="0.6">
+                    <a href="#resume" class="btn btn-primary" aria-label="Download resume">Download Resume</a>
+                    <a href="#contact" class="btn btn-secondary" aria-label="Contact me">Contact Me</a>
+                </div>
+                <div class="scroll-indicator reveal-item" aria-hidden="true" data-delay="0.8">
+                    <div class="mouse">
+                        <span class="wheel"></span>
+                    </div>
+                    <span class="scroll-text">Scroll to explore</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+          
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <aside class="about-aside" aria-label="Profile and interests">
+                        <figure class="profile-figure">
+                            <img src="assets/profile1.jpeg" alt="Sneh - profile photo" class="profile-img">
+                        </figure>
+
+                        <div class="interests" aria-labelledby="interestsHeading">
+                            <h3 id="interestsHeading">Interests</h3>
+                            <ul class="interests-list">
+                               
+                                <li><button class="interest-pill" type="button">Python Programming</button></li>
+                                <li><button class="interest-pill" type="button">Data Analysis</button></li>
+                                <li><button class="interest-pill" type="button">Web Development</button></li>
+                            </ul>
+                        </div>
+                    </aside>
+                <div class="about-text">
+                    <p class="mission">Mission: Build reliable, accessible, and maintainable web applications that solve real problems and help teams move faster.</p>
+
+                    <ul class="about-list">
+                        <li><strong>Current:</strong> BCA student (Expected 2026) — Focused on software engineering and data-driven apps.</li>
+                        <li><strong>Tech:</strong> Python, PHP, JavaScript, HTML/CSS, MySQL — experienced building full-stack apps.</li>
+                        <li><strong>Experience:</strong> Internship at Bytes Bizz Technolo — contributed to full-stack features and performance improvements.</li>
+                        
+                    </ul>
+
+                    <div class="about-highlights"> 	
+                        <h4>Highlights</h4>
+                        <ul>
+                            <li>Built responsive admin panels with authentication and  CRUD features.</li>
+                            <li>Implemented data dashboards using Python and visualization libraries.</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-actions">
+                        <a href="assets/resume.pdf" class="btn btn-secondary about-cta" download aria-label="Download resume">Download Resume</a>
+                        <a href="#projects" class="btn btn-primary about-cta" aria-label="View projects">See Projects</a>
+                    </div>
+
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+	
+		<!-- Skills Section -->
+			<section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+                <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <div class="skill-icon">🐍</div>
+                            <div class="skill-name">Python</div>
+                            <div class="skill-level">Advanced</div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">🐘</div>
+                            <div class="skill-name">PHP</div>
+                            <div class="skill-level">Advanced</div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">☕</div>
+                            <div class="skill-name">Java</div>
+                            <div class="skill-level">Intermediate</div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">⚙️</div>
+                            <div class="skill-name">C</div>
+                            <div class="skill-level">Intermediate</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Technologies -->
+                <div class="skill-category">
+                    <h3>Web Technologies</h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <div class="skill-icon">🏗️</div>
+                            <div class="skill-name">HTML</div>
+                            <div class="skill-level">Advanced</div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">🎨</div>
+                            <div class="skill-name">CSS</div>
+                            <div class="skill-level">Advanced</div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">⚡</div>
+                            <div class="skill-name">JavaScript</div>
+                            <div class="skill-level">Advanced</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & Full Stack -->
+                <div class="skill-category">
+                    <h3>Backend & Full Stack</h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <div class="skill-icon">🔐</div>
+                            <div class="skill-name">Authentication & Authorization</div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">🧩</div>
+                            <div class="skill-name">CRUD Operations</div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">🔄</div>
+                            <div class="skill-name">REST API Integration</div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">🗃️</div>
+                            <div class="skill-name">MySQL / Database Design</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+   
+    <!-- Resume Section -->
+   <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <div class="resume-content">
+                <div class="resume-info">
+                    <div class="resume-detail">
+                        <h3>📄 My Resume</h3>
+                        <p id="resumeName">Loading...</p>
+                        <p id="resumeEmail">Loading...</p>
+                        <p id="resumePhone">Loading...</p>
+                        <div class="skills-preview">
+                            <h4>Key Skills</h4>
+                            <div id="resumeSkills">Loading...</div>
+                        </div>
+                    </div>
+                    <div class="resume-action">
+                        <a href="assets/resume.pdf" class="btn btn-primary" download>Download Resume (PDF)</a>
+                        <p class="resume-note">Resume PDF: Place your resume.pdf in the assets folder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience & Education</h2>
+            <div class="timeline">
+                <!-- Education -->
+                <div class="timeline-item education">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Computer Applications</h3>
+                        <p class="timeline-date">Expected Graduation: 2026</p>
+                        <p class="timeline-description">
+                            Pursuing a comprehensive degree in computer applications with focus on software development, 
+                            database management, and web technologies.
+                        </p>
+                    </div>
+                </div>
+			</section>
+                <!-- Internship -->
+                <div class="timeline-item internship">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Internship - Bytes Bizz Technolo</h3>
+                        <p class="timeline-date">Remote</p>
+                        <p class="timeline-description">
+                            Web site Developer and Designing
+							that provides hands-on training in software, programming, and web developmen
+                            hands-on experience with modern development practices and technologies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-label">Email:</span>
+                            <a href="mailto:nenavivek2005@gmail.com">nenavivek2005@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Phone:</span>
+                            <a href="tel:+916356651811">+91 6356651811</a>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-label">GitHub:</span>
+                            <a href="https://github.com/viveknena" target="_blank">GitHub Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Your email">
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Your message"></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p class="form-note">This is a frontend form. No backend submission is performed.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2026 VIVEKK. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/viveknena" target="_blank" aria-label="GitHub" class="footer-link">
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://wa.me/qr/S2S75THTC3TNL1" target="_blank" aria-label="whatsapp" class="footer-link">
+                        <span>Whatsapp</span>
+                    </a>
+                    <a href="mailto:nenavivek2005@gmail.com" aria-label="Email" class="footer-link">
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
